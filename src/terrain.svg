@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="210" viewBox="0 0 640 210">
+  <defs>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M32 0H0V32" fill="none" stroke="#90b5a2" stroke-opacity=".14" />
+    </pattern>
+    <polygon id="contour" points="1.6582,0.0000 1.6823,0.0784 1.6824,0.1576 1.6595,0.2352 1.6165,0.3090 1.5573,0.3779 1.4868,0.4413 1.4093,0.4996 1.3287,0.5535 1.2476,0.6043 1.1672,0.6529 1.0875,0.7001 1.0074,0.7459 0.9254,0.7896 0.8399,0.8301 0.7497,0.8656 0.6543,0.8944 0.5545,0.9149 0.4514,0.9263 0.3472,0.9284 0.2440,0.9224 0.1435,0.9100 0.0468,0.8939 -0.0459,0.8770 -0.1359,0.8622 -0.2253,0.8517 -0.3167,0.8468 -0.4131,0.8477 -0.5170,0.8530 -0.6294,0.8604 -0.7503,0.8664 -0.8777,0.8675 -1.0077,0.8599 -1.1353,0.8406 -1.2544,0.8076 -1.3591,0.7603 -1.4441,0.6995 -1.5055,0.6272 -1.5415,0.5464 -1.5527,0.4609 -1.5416,0.3741 -1.5130,0.2892 -1.4726,0.2087 -1.4269,0.1337 -1.3817,0.0644 -1.3418,0.0000 -1.3103,-0.0611 -1.2884,-0.1207 -1.2749,-0.1807 -1.2673,-0.2423 -1.2617,-0.3062 -1.2539,-0.3722 -1.2395,-0.4394 -1.2154,-0.5063 -1.1795,-0.5713 -1.1309,-0.6326 -1.0705,-0.6892 -1.0000,-0.7404 -0.9216,-0.7864 -0.8377,-0.8280 -0.7503,-0.8664 -0.6608,-0.9032 -0.5694,-0.9395 -0.4756,-0.9759 -0.3785,-1.0122 -0.2770,-1.0472 -0.1701,-1.0790 -0.0579,-1.1049 0.0588,-1.1218 0.1777,-1.1269 0.2957,-1.1179 0.4091,-1.0938 0.5139,-1.0544 0.6069,-1.0014 0.6857,-0.9372 0.7497,-0.8656 0.7999,-0.7906 0.8393,-0.7162 0.8721,-0.6457 0.9036,-0.5817 0.9390,-0.5253 0.9830,-0.4761 1.0386,-0.4327 1.1073,-0.3925 1.1880,-0.3526 1.2775,-0.3100 1.3708,-0.2620 1.4618,-0.2071 1.5439,-0.1447 1.6110,-0.0751" vector-effect="non-scaling-stroke" />
+  </defs>
+  <rect width="100%" height="100%" fill="url(#grid)" />
+  <g fill="none" stroke="#a3bf9f" stroke-opacity=".27">
+    <use href="#contour" transform="translate(380 3) scale(24.00)" />
+    <use href="#contour" transform="translate(380 3) scale(34.00)" />
+    <use href="#contour" transform="translate(380 3) scale(44.00)" />
+    <use href="#contour" transform="translate(380 3) scale(54.00)" />
+    <use href="#contour" transform="translate(380 3) scale(64.00)" />
+    <use href="#contour" transform="translate(380 3) scale(74.00)" />
+    <use href="#contour" transform="translate(380 3) scale(84.00)" />
+    <use href="#contour" transform="translate(380 3) scale(94.00)" />
+    <use href="#contour" transform="translate(380 3) scale(104.00)" />
+    <use href="#contour" transform="translate(380 3) scale(114.00)" />
+    <use href="#contour" transform="translate(380 3) scale(124.00)" />
+    <use href="#contour" transform="translate(380 3) scale(134.00)" />
+    <use href="#contour" transform="translate(380 3) scale(144.00)" />
+    <use href="#contour" transform="translate(380 3) scale(154.00)" />
+    <use href="#contour" transform="translate(380 3) scale(164.00)" />
+    <use href="#contour" transform="translate(70 210) scale(18.24)" />
+    <use href="#contour" transform="translate(70 210) scale(25.84)" />
+    <use href="#contour" transform="translate(70 210) scale(33.44)" />
+    <use href="#contour" transform="translate(70 210) scale(41.04)" />
+    <use href="#contour" transform="translate(70 210) scale(48.64)" />
+    <use href="#contour" transform="translate(70 210) scale(56.24)" />
+    <use href="#contour" transform="translate(70 210) scale(63.84)" />
+    <use href="#contour" transform="translate(70 210) scale(71.44)" />
+    <use href="#contour" transform="translate(70 210) scale(79.04)" />
+    <use href="#contour" transform="translate(70 210) scale(86.64)" />
+    <use href="#contour" transform="translate(70 210) scale(94.24)" />
+    <use href="#contour" transform="translate(70 210) scale(101.84)" />
+    <use href="#contour" transform="translate(70 210) scale(109.44)" />
+    <use href="#contour" transform="translate(70 210) scale(117.04)" />
+    <use href="#contour" transform="translate(70 210) scale(124.64)" />
+    <use href="#contour" transform="translate(650 210) scale(19.68)" />
+    <use href="#contour" transform="translate(650 210) scale(27.88)" />
+    <use href="#contour" transform="translate(650 210) scale(36.08)" />
+    <use href="#contour" transform="translate(650 210) scale(44.28)" />
+    <use href="#contour" transform="translate(650 210) scale(52.48)" />
+    <use href="#contour" transform="translate(650 210) scale(60.68)" />
+    <use href="#contour" transform="translate(650 210) scale(68.88)" />
+    <use href="#contour" transform="translate(650 210) scale(77.08)" />
+    <use href="#contour" transform="translate(650 210) scale(85.28)" />
+    <use href="#contour" transform="translate(650 210) scale(93.48)" />
+    <use href="#contour" transform="translate(650 210) scale(101.68)" />
+    <use href="#contour" transform="translate(650 210) scale(109.88)" />
+    <use href="#contour" transform="translate(650 210) scale(118.08)" />
+    <use href="#contour" transform="translate(650 210) scale(126.28)" />
+    <use href="#contour" transform="translate(650 210) scale(134.48)" />
+  </g>
+  <path d="M138 148C180 146 196 71 237 91S306 146 338 101S364 32 425 58S482 94 504 50" fill="none" stroke="#e9be73" stroke-width="2.5" stroke-dasharray="6 6" />
+  <g fill="#e9be73" stroke="#284c42" stroke-width="4">
+    <circle cx="138" cy="148" r="7" />
+    <circle cx="504" cy="50" r="7" />
+  </g>
+</svg>

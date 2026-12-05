@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#183c39" />
+    <title>TripPack — Планировщик поездок</title>
+  </head>
+  <body>
+    <div id="workspace">
+      <header>
+        <div class="top wrap">
+          <a class="brand" href="./"
+            ><span class="brand-icon" data-icon="backpack"></span>TripPack</a
+          >
+          <div class="connection">
+            <span id="status" role="status">Подключение…</span
+            ><button id="settings">
+              <i data-icon="settings"></i>Настройки сервера
+            </button>
+          </div>
+        </div>
+      </header>
+      <main class="wrap">
+        <section class="banner">
+          <div>
+            <h1>Планировщик поездок</h1>
+            <p>Ваши маршруты и списки вещей в одном месте.</p>
+          </div>
+        </section>
+        <div id="error" role="alert" hidden></div>
+        <div class="columns">
+          <aside class="card">
+            <div class="heading">
+              <h2>Мои поездки</h2>
+              <span class="count" id="trip-count">—</span>
+            </div>
+            <button id="new-trip" class="primary wide">
+              <i data-icon="plus"></i>Новая поездка
+            </button>
+            <nav id="trips" aria-label="Поездки"></nav>
+          </aside>
+          <section class="card packing">
+            <div class="heading">
+              <span class="section-icon" data-icon="list-checks"></span>
+              <h2>Список вещей</h2>
+            </div>
+            <div id="detail"></div>
+          </section>
+        </div>
+      </main>
+    </div>
+    <dialog id="dialog">
+      <form id="form">
+        <div class="heading">
+          <h2 id="modal-title"></h2>
+          <button
+            type="button"
+            class="icon close"
+            aria-label="Закрыть"
+            data-icon="x"
+          ></button>
+        </div>
+        <div id="fields"></div>
+        <p role="alert" id="form-error" hidden></p>
+        <div class="buttons">
+          <button type="button" class="cancel">Отмена</button
+          ><button class="primary" id="submit">Сохранить</button>
+        </div>
+      </form>
+    </dialog>
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
