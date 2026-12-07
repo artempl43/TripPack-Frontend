@@ -1,0 +1,43 @@
+name: CD
+
+on:
+    push:
+        branches:
+            - main
+
+permissions:
+    contents: read
+    pages: write
+    id-token: write
+
+jobs:
+    deploy:
+        runs-on: ubuntu-latest
+
+        environment:
+            name: github-pages
+            url: ${{ steps.deployment.outputs.page_url }}
+
+        steps:
+            - name: Получение исходного кода
+              uses: actions/checkout@v6
+
+            - name: Установка Node.js
+              uses: actions/setup-node@v6
+              with:
+                  node-version: '24'
+
+            - name: Установка зависимостей
+              run: npm ci
+
+            - name: Сборка приложения
+              run: npm run build
+
+            - name: Загрузка артефакта
+              uses: actions/upload-pages-artifact@v4
+              with:
+                  path: ./dist
+
+            - name: Публикация на GitHub Pages
+              id: deployment
+              uses: actions/deploy-pages@v4
