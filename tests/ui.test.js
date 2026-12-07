@@ -1,12 +1,16 @@
 // @vitest-environment jsdom
 import { readFileSync } from 'node:fs'
-import { afterEach, expect, it, vi } from 'vitest'
+import { afterEach, beforeEach, expect, it, vi } from 'vitest'
 
 const html = readFileSync('index.html', 'utf8')
 const $ = (selector) => document.querySelector(selector)
+beforeEach(() => {
+  vi.stubGlobal('localStorage', globalThis.jsdom.window.localStorage)
+})
+
 afterEach(() => {
-  vi.unstubAllGlobals()
   localStorage.clear()
+  vi.unstubAllGlobals()
 })
 
 it('выбирает поездку, отмечает вещь, обновляет прогресс и применяет фильтр сервера', async () => {
